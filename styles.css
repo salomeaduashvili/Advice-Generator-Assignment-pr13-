@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #202733;
+  font-family: "Manrope", sans-serif;
+  min-height: 100vh;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 12rem 1.6rem 23.2rem;
+}
+
+#content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 2.4rem 6.4rem;
+  border-radius: 10px;
+  box-shadow: 30px 50px 80px 0 rgba(0, 0, 0, 0.1);
+  background-color: #313a48;
+}
+
+p {
+  margin: 0 9.6rem 2.4rem 9.5rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 3.46px;
+  color: #53ffaa;
+}
+
+h1 {
+  margin: 2.4rem 0;
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: -0.26px;
+  text-align: center;
+  color: #cee3e9;
+  max-width: 31rem;
+}
+
+#content img {
+  content: url(./images/pattern-divider-mobile.svg);
+}
+
+#dice {
+  width: 6.4rem;
+  height: 6.4rem;
+  padding: 2rem;
+  background-color: #53ffaa;
+  border-radius: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#dice:hover {
+  box-shadow: 0 0 40px 0 #53ffaa;
+  background-color: #53ffaa;
+}
+
+#dice:active {
+  opacity: 0.7;
+}
+
+@media screen and (min-width: 90rem) {
+  main {
+    padding: 22.3rem 45rem;
+    max-width: 90rem;
+  }
+
+  #content {
+    padding: 4.8rem 4.8rem 7.2rem;
+  }
+
+  p {
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 4.09px;
+    text-align: center;
+  }
+
+  h1 {
+    margin: 0 0 4rem;
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+    max-width: 90rem;
+  }
+
+  #content img {
+    content: url(./images/pattern-divider-desktop.svg);
+  }
+}
